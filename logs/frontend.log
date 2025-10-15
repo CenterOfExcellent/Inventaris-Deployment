@@ -1,0 +1,18 @@
+
+> e-commerce@0.1.0 start
+> next start
+
+   ▲ Next.js 15.4.5
+   - Local:        http://localhost:3002
+   - Network:      http://192.168.99.252:3002
+
+ ✓ Starting...
+ ⚠ Invalid next.config.ts options detected: 
+ ⚠     Unrecognized key(s) in object: 'turbo'
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ⚠ Warning: Found multiple lockfiles. Selecting /home/rivera/CI-BCS/Inventaris/Deployment/package-lock.json.
+   Consider removing the lockfiles at:
+   * /home/rivera/CI-BCS/Inventaris/Deployment/frontend/package-lock.json
+
+ ⚠ "next start" does not work with "output: standalone" configuration. Use "node .next/standalone/server.js" instead.
+ ✓ Ready in 436ms

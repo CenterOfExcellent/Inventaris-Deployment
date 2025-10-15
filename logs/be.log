@@ -1,0 +1,16 @@
+INFO:     Started server process [84063]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[DEBUG] Loaded frontend_ip: http://localhost:3002, backend_port: 8000
+Front End: http://localhost:3002
+Front End: http://localhost:3002
+INFO:     127.0.0.1:41724 - "POST /login HTTP/1.1" 200 OK
+[DEBUG REQUIRE_ADMIN] Cookie user: kingadmin
+[DEBUG REQUIRE_ADMIN] Query result for kingadmin: <sqlite3.Row object at 0x7fc5c3b35540>
+INFO:     127.0.0.1:41724 - "GET /admin/user HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [84063]
+waitpid: No child processes
