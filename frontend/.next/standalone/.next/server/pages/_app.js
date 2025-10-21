@@ -1,1 +1,0 @@
-"use strict";(()=>{var a={};a.id=255,a.ids=[255],a.modules={4396:a=>{a.exports=require("react")},8732:a=>{a.exports=require("react/jsx-runtime")}};var b=require("../webpack-runtime.js");b.C(a);var c=b.X(0,[96],()=>b(b.s=9380));module.exports=c})();
