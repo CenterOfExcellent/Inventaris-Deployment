@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/admin/page": "/admin",
+  "/bc/page": "/bc",
+  "/dkv/page": "/dkv",
+  "/guru/page": "/guru",
+  "/kabeng/page": "/kabeng",
+  "/kepsek/page": "/kepsek",
+  "/page": "/",
+  "/rpl/page": "/rpl",
+  "/tkj/page": "/tkj",
+  "/unathorized/page": "/unathorized",
+  "/wasapras/page": "/wasapras"
+}

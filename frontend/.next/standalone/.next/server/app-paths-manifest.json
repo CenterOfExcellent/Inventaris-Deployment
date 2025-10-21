@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/admin/page": "app/admin/page.js",
+  "/bc/page": "app/bc/page.js",
+  "/dkv/page": "app/dkv/page.js",
+  "/guru/page": "app/guru/page.js",
+  "/kabeng/page": "app/kabeng/page.js",
+  "/kepsek/page": "app/kepsek/page.js",
+  "/page": "app/page.js",
+  "/rpl/page": "app/rpl/page.js",
+  "/tkj/page": "app/tkj/page.js",
+  "/unathorized/page": "app/unathorized/page.js",
+  "/wasapras/page": "app/wasapras/page.js"
+}
